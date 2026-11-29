@@ -2,10 +2,10 @@
   "spdxVersion": "SPDX-2.3",
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "rapier-math-3.0.0",
-  "documentNamespace": "https://rapier.website/spdx/rapier-math-3.0.0-2825714cd36ab23353d28c7947666e28dee9a9bdbf62b10fd0a8ab342e69ee47",
+  "name": "rapier-math-3.1.0",
+  "documentNamespace": "https://rapier.website/spdx/rapier-math-3.1.0-f7513e9078e35bc7fe471960b6a5dc7822d80f7ad35e4321c5d2c131ea6c4ac7",
   "creationInfo": {
-    "created": "2026-10-31T05:08:43.000Z",
+    "created": "2026-11-29T20:48:18.000Z",
     "creators": [
       "Tool: rapier-math-components",
       "Organization: rapier.website"
@@ -15,17 +15,17 @@
     {
       "name": "rapier-math",
       "SPDXID": "SPDXRef-rapier-math",
-      "versionInfo": "3.0.0",
+      "versionInfo": "3.1.0",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "MIT AND LicenseRef-GUST-Font-License",
       "licenseDeclared": "MIT AND LicenseRef-GUST-Font-License",
       "copyrightText": "NOASSERTION",
-      "sourceInfo": "Verified public build inputs: docs/math-resources.json (SHA-256 d5d9b6b5c5320d97caf82ea1a3415def25b3ddfe1bb9f1a58d5f28b55aaa0bf8).",
+      "sourceInfo": "Verified public build inputs: docs/math-resources.json (SHA-256 6cd5acc62440cc4ced93312a4fea23bceda2660f4f23adb48693b1c420d6d434).",
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "2825714cd36ab23353d28c7947666e28dee9a9bdbf62b10fd0a8ab342e69ee47"
+          "checksumValue": "f7513e9078e35bc7fe471960b6a5dc7822d80f7ad35e4321c5d2c131ea6c4ac7"
         }
       ]
     },

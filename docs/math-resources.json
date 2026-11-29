@@ -1,12 +1,12 @@
 {
-  "bundle": "rapier-math-3.0.0.js",
+  "bundle": "rapier-math-3.1.0.js",
   "packageBundle": "dist/rapier-math.js",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "license": "MIT AND LicenseRef-GUST-Font-License",
   "bytes": 742684,
   "gzipBytes": 421701,
-  "sha256": "2825714cd36ab23353d28c7947666e28dee9a9bdbf62b10fd0a8ab342e69ee47",
-  "sha384": "t7kbxrkzF1YSQz1jItY5cbSBCUaO5aV0PPaQ3tgWvIXXS2jRL9Oq/6TLazcPCpJr",
+  "sha256": "f7513e9078e35bc7fe471960b6a5dc7822d80f7ad35e4321c5d2c131ea6c4ac7",
+  "sha384": "ScqVpxxnEv66kw08gHxrm/D7ty17X3GlpuVoZUl5mA1okCGTCMNwUYdkKbqJn3bU",
   "sources": [
     {
       "file": "math/font.js",
@@ -90,7 +90,7 @@
       "file": "math/classic.js",
       "packageFile": "src/math/classic.js",
       "bytes": 269,
-      "sha256": "c4d5fcbf318dd8ecb10871f67826111c2a436ca17f9065491e462eb721229857"
+      "sha256": "fd1f5b1096dd484b048638fab5ff149edbd9d5f0048cbf645e8b7a9f1ccf3288"
     }
   ],
   "recipe": [
@@ -103,8 +103,8 @@
     {
       "file": "math/FONT-SOURCE.md",
       "packageFile": "docs/font-source.md",
-      "bytes": 12641,
-      "sha256": "9827c9ab8e0b600f3b8646b0611819b68b52dc60b526aa39992a22111d9847eb"
+      "bytes": 12635,
+      "sha256": "18d22cc21724f7d150ea4642dc95a280966392303f1b6f42d7a0f407c0178e98"
     },
     {
       "file": "math/FONT-LICENSE.txt",
@@ -115,8 +115,8 @@
     {
       "file": "tools/build-math.mjs",
       "packageFile": "src/tools/build-math.mjs",
-      "bytes": 11595,
-      "sha256": "fc9b00db8882ebcc4fa316efd8a8749dab444926fc0f994b1e4ec32ffcd9ae18"
+      "bytes": 11626,
+      "sha256": "72b44fef13b3109a3e12552e164626aa1dcb64886ec181dd0b62d5c92ec581ea"
     },
     {
       "file": "math/LICENSE-MIT",
@@ -133,32 +133,38 @@
     {
       "file": "math/package-layout.mjs",
       "packageFile": "src/math/package-layout.mjs",
-      "bytes": 925,
-      "sha256": "72e90f365ff6ccf9741ab12a3bd9d7466389f1794c24b73dc86c831743923d36"
+      "bytes": 993,
+      "sha256": "b70a8b45112a7e7b3eb8a05a9837de39cbd8a50d7aefd140e91cb2b0e430cb4c"
     },
     {
       "file": "math/package-readme.mjs",
       "packageFile": "src/math/package-readme.mjs",
-      "bytes": 1949,
-      "sha256": "a852b158999d03ec6a4b2e479cb49bf246e9b8f14d4b54a86d67e32bf7b58bb1"
+      "bytes": 2095,
+      "sha256": "a72890e98766f6cebbbc860b1e773debd8e9a04dacff1af75e568c84cbdf579a"
     },
     {
       "file": "math/README.md",
       "packageFile": "docs/api.md",
-      "bytes": 24187,
-      "sha256": "636243ac6b4f9a5687359eaaa95abdd79ecc145a11ca0f9b393ff82166777bb4"
-    },
-    {
-      "file": "math/CHANGELOG.md",
-      "packageFile": "CHANGELOG.md",
-      "bytes": 1024,
-      "sha256": "4adf7ef95a37ca26ea3adfd98a6b2bef77120fa4b0cb2c45ad6eaa6c9d53b345"
+      "bytes": 24296,
+      "sha256": "fed96a04c7c39a71d814344e922e883a8492394aa8fea6ec58a11b283d2946ad"
     },
     {
       "file": "math/SEMANTICS.md",
       "packageFile": "docs/semantics.md",
       "bytes": 18413,
-      "sha256": "e0cd9370ffe88a38658bd4de193002429ad202b772655a0e8c7104e426ba1519"
+      "sha256": "ead72ea53908d98dc81dc6f12f87b5e4a9498c8d908f3bcada116e990a9b7f98"
+    },
+    {
+      "file": "math/cli.mjs",
+      "packageFile": "dist/cli.mjs",
+      "bytes": 19282,
+      "sha256": "8b8f94baa894fc81a31f833a1e986ec7699d5763b7bbb590961542aee7cfabad"
+    },
+    {
+      "file": "math/skills/rapier-math/SKILL.md",
+      "packageFile": "skills/rapier-math/SKILL.md",
+      "bytes": 4916,
+      "sha256": "31a509e5388a15324d98be9b138cef44c53333b8e7280ca97217c393299c4413"
     }
   ],
   "components": [
@@ -206,14 +212,14 @@
     {
       "file": "math/delimiters.mjs",
       "packageFile": "dist/delimiters.mjs",
-      "bytes": 1945,
-      "sha256": "2847d23ba78534b32348d5e642ded601e4f6fd9c41e10d80c46955d440d24eba"
+      "bytes": 3283,
+      "sha256": "19dc9d5c0ce1051e6e1481e62d28c988c7d8fde1e85d68b6dcc41f8891da0461"
     },
     {
       "file": "math/markdown-rules.mjs",
       "packageFile": "dist/markdown-rules.mjs",
-      "bytes": 6000,
-      "sha256": "f0e8fd1e899c99e90293088dd17d4ed14d3ef9a3a1e6558d13f7ce66999ba67d"
+      "bytes": 6749,
+      "sha256": "3ef451b770756575674c44b16a27527e75c76a01517f4f6568da109ddee8fe69"
     },
     {
       "file": "math/reuse.mjs",
@@ -284,8 +290,8 @@
     {
       "file": "math/classic.d.ts",
       "packageFile": "dist/classic.d.ts",
-      "bytes": 347,
-      "sha256": "ce6c4d57a671e473a5a66c36a79b612f220954f49a624b22694311ca46a4be25"
+      "bytes": 305,
+      "sha256": "f1bad476b58469beb7feca3f92f5fc6a6f47b8a31c7031c0d027a843c2276182"
     },
     {
       "file": "math/delimiters.d.ts",
@@ -387,7 +393,7 @@
       "file": "math/examples/README.md",
       "packageFile": "examples/README.md",
       "bytes": 2881,
-      "sha256": "97d7028dc1707b309abd073e59c98f94727ba89aa00177e69ed31b0720ba4d91"
+      "sha256": "fbe6ff6a4424856a9167f39444aa73ad7272fc01c130160ba68a38724cbd86e9"
     }
   ]
 }

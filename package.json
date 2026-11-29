@@ -1,6 +1,6 @@
 {
   "name": "rapier-math",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "description": "Self-contained offline LaTeX-to-SVG rendering with Latin Modern outlines, optional Markdown integrations and streaming helpers.",
   "type": "module",
   "main": "./dist/index.mjs",
@@ -73,14 +73,17 @@
       "optional": true
     }
   },
+  "bin": {
+    "rapier-math": "./dist/cli.mjs"
+  },
   "files": [
     "dist",
     "src",
     "docs",
     "examples",
+    "skills",
     "LICENSE",
-    "README.md",
-    "CHANGELOG.md"
+    "README.md"
   ],
   "license": "SEE LICENSE IN LICENSE",
   "author": "Jack Skipworth",
